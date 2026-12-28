@@ -1,174 +1,103 @@
-\<!-- PROFILE HEADER -->
+# Hi there! 👋 I'm Varun Dixit
 
-\<div align="center">
+### 💻 Backend Developer | Java | Spring Boot
 
-# 👋 Hi, I'm Varun Dixit
-
-### 💻 Java Backend Developer | Spring Boot | Software Developer
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Backend+Developer;Spring+Boot+Enthusiast;Problem+Solver;Building+Scalable+REST+APIs](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Java+Backend+Developer;Spring+Boot+Enthusiast;Problem+Solver;Building+Scalable+REST+APIs)" alt="Typing SVG" />
-
-\<p>   \<img src="[https://img.shields.io/badge/Focus-Backend%20Development-blue?style=for-the-badge](https://img.shields.io/badge/Focus-Backend%20Development-blue?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=java](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge\&logo=java)"/>   \<img src="[https://img.shields.io/badge/Learning-Spring%20Boot-green?style=for-the-badge&logo=spring](https://img.shields.io/badge/Learning-Spring%20Boot-green?style=for-the-badge\&logo=spring)"/> \</p>
-
-\</div>
+I'm a Computer Science undergraduate passionate about building secure, scalable backend applications, designing REST APIs, and solving real-world problems through code.
 
 ---
 
-## 🚀 About Me
+## ⚡ A Quick Introduction
 
-- 🎓 Passionate about software development and backend engineering.
-- 💻 Working with **Java, Spring Boot and REST API Development**.
-- 🌱 Exploring **Spring AI, Generative AI integration and advanced backend architecture**.
-- 🔐 Interested in JWT Authentication, Spring Security and database management.
-- 🧠 Practicing Data Structures & Algorithms and competitive programming.
-- 🎯 Focused on building secure, scalable and real-world applications.
-
----
-
-## 🛠️ Tech Stack & Tools
-
-\<div align="center">
-
-### Programming Languages
-
-\<img src="[https://skillicons.dev/icons?i=java,cpp,python,js](https://skillicons.dev/icons?i=java,cpp,python,js)" />
-
-### Backend Development
-
-\<img src="[https://skillicons.dev/icons?i=spring,hibernate,maven](https://skillicons.dev/icons?i=spring,hibernate,maven)" />
-
-### Frontend Development
-
-\<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" />
-
-### Database & Tools
-
-\<img src="[https://skillicons.dev/icons?i=postgres,mysql,git,github,idea,vscode,postman](https://skillicons.dev/icons?i=postgres,mysql,git,github,idea,vscode,postman)" />
-
-\</div>
+- 🎓 Currently pursuing **B.Tech in Computer Science & Engineering** at ABES Engineering College.
+- 🌱 Currently learning **Spring AI, Generative AI Integration, and Advanced Backend Architecture**.
+- 💼 Open to **Internship Opportunities** in Java Backend Development and Software Engineering.
+- 🧠 Interested in **Data Structures & Algorithms, REST API Design, System Design, and Competitive Programming**.
+- 🏆 Earned the **LeetCode 100 Days Badge** by consistently solving coding problems for 100 days.
 
 ---
 
-## 💼 Featured Projects
+## 💻 Languages, Frameworks & Tools
 
-\<table>
-\<tr>
-\<td width="50%">
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=java,cpp,python,js" />
+
+### Frameworks & Technologies
+
+<img src="https://skillicons.dev/icons?i=spring,hibernate,maven,html,css" />
+
+### Databases & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,idea,vscode,postman" />
+
+</div>
+
+**Core Concepts:** OOP · DSA · SQL · REST APIs · JWT Authentication · Spring Security · Spring Data JPA · AOP
+
+---
+
+## 💼 Experience
+
+- **Backend Development | Academic & Personal Projects**
+  - Designed and developed backend applications using Java and Spring Boot.
+  - Worked with REST APIs, authentication, database integration, and secure application architecture.
+  - Practiced building maintainable and scalable application components.
+
+---
+
+## 🚀 Projects
 
 ### 🌦️ Weather Tracker API
+**Java | Spring Boot | JWT | REST API**
 
-A secure weather tracking REST API built using Spring Boot.
+- Developed a secure weather tracking REST API with JWT authentication and external weather service integration.
 
-**Features:**
+### 🎬 CineSphere – Movie Ticket Booking System
+**Java | Spring Boot | Spring Security | PostgreSQL**
 
-- REST API development
-- JWT Authentication
-- External weather API integration
-- Secure backend architecture
-
-\</td>
-\<td width="50%">
-
-### 🎬 CineSphere
-
-A full-stack movie ticket booking application.
-
-**Features:**
-
-- Movie discovery
-- Seat selection
-- Secure user authentication
-- Booking and payment processing
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%">
+- Built a full-stack movie ticket booking application featuring movie discovery, seat selection, secure bookings, and payment processing.
 
 ### 💻 LeetCode Practice
+**Java | Data Structures & Algorithms**
 
-Java solutions for Data Structures and Algorithms.
+- Practicing problem-solving through Java solutions, focusing on arrays, strings, hashing, sliding window, and other DSA concepts.
 
-**Focus:**
+---
 
-- Arrays and Strings
-- Sliding Window
-- Hashing
-- Problem Solving
+## 🎓 Education & Certifications
 
-\</td>
-\<td width="50%">
+### 🎓 Bachelor of Technology (B.Tech)
+**Computer Science & Engineering**
 
-### 🚀 More Projects
+ABES Engineering College
 
-Explore my GitHub repositories to discover more projects, experiments and development work.
+- CGPA: **8.73 / 10**
 
-\</td>
-\</tr>
-\</table>
+### 🏆 Achievements
+
+- LeetCode 100 Days Badge
+- Consistent practice in Data Structures & Algorithms
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Varun-2-ux&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Varun-2-ux\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Varun-2-ux&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Varun-2-ux&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Varun-2-ux\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Varun-2-ux&layout=compact&theme=tokyonight&hide_border=true" />
 
-\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=Varun-2-ux&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Varun-2-ux\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+</div>
 
 ---
 
-## 🏆 GitHub Achievements
+<div align="center">
 
-\<div align="center">
+### 💡 Code. Learn. Build. Repeat.
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=Varun-2-ux&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Varun-2-ux\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" width="100%" />
+**Thanks for visiting my GitHub profile!** 🚀
 
-\</div>
-
----
-
-## 📈 Contribution Activity
-
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Varun-2-ux&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Varun-2-ux\&theme=tokyo-night\&hide_border=true)" width="100%" />
-
-\</div>
-
----
-
-## 🤝 Connect With Me
-
-\<div align="center">
-
-\<a href="[https://github.com/Varun-2-ux](https://github.com/Varun-2-ux)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-
-\<!-- Add your LinkedIn and LeetCode links here -->
-
-\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-
-\</div>
-
----
-
-\<div align="center">
-
-### 💡 "Code. Learn. Build. Repeat."
-
-⭐ Thanks for visiting my profile!
-
-\<img src="[https://komarev.com/ghpvc/?username=Varun-2-ux&label=Profile%20Views&color=blue&style=flat](https://komarev.com/ghpvc/?username=Varun-2-ux\&label=Profile%20Views\&color=blue\&style=flat)" />
-
-\</div>
+</div>
