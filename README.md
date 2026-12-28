@@ -52,11 +52,6 @@ Passionate about building secure, scalable REST APIs with Java and Spring Boot, 
 
 ## 🚀 Featured Projects
 
-### 🛒 ShopSphere – Full-Stack E-Commerce Application
-
-**Java | Spring Boot | PostgreSQL | React**
-
-- Developed a full-stack e-commerce application with Spring Boot and PostgreSQL, focusing on backend services and application functionality.
 
 ### 🏦 BankEase – Banking Management System
 
