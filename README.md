@@ -1,18 +1,18 @@
 # Hi there! 👋 I'm Varun Dixit
 
-### 💻 Backend Developer | Java | Spring Boot
+### Backend-Focused Computer Science Undergraduate | Java | Spring Boot
 
-I'm a Computer Science undergraduate passionate about building secure, scalable backend applications, designing REST APIs, and solving real-world problems through code.
+Passionate about building secure, scalable REST APIs with Java and Spring Boot, exploring Generative AI, and sharpening problem-solving skills through competitive programming.
 
 ---
 
 ## ⚡ A Quick Introduction
 
-- 🎓 Currently pursuing **B.Tech in Computer Science & Engineering** at ABES Engineering College.
+- 🎓 Currently pursuing **B.Tech in Computer Science & Engineering** at ABES Engineering College (CGPA: **8.73/10**).
 - 🌱 Currently learning **Spring AI, Generative AI Integration, and Advanced Backend Architecture**.
-- 💼 Open to **Internship Opportunities** in Java Backend Development and Software Engineering.
-- 🧠 Interested in **Data Structures & Algorithms, REST API Design, System Design, and Competitive Programming**.
-- 🏆 Earned the **LeetCode 100 Days Badge** by consistently solving coding problems for 100 days.
+- 💼 Open to **internships and opportunities** in Java Backend Development and Software Engineering.
+- 🧩 Passionate about **Data Structures & Algorithms, REST API Design, Backend Development, and Competitive Programming**.
+- 🏆 Earned the **LeetCode 100 Days Badge (2026)** through consistent problem-solving.
 
 ---
 
@@ -20,9 +20,9 @@ I'm a Computer Science undergraduate passionate about building secure, scalable 
 
 <div align="center">
 
-### Languages
+### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,cpp,python,js" />
+<img src="https://skillicons.dev/icons?i=java,cpp,c,js" />
 
 ### Frameworks & Technologies
 
@@ -34,70 +34,101 @@ I'm a Computer Science undergraduate passionate about building secure, scalable 
 
 </div>
 
-**Core Concepts:** OOP · DSA · SQL · REST APIs · JWT Authentication · Spring Security · Spring Data JPA · AOP
+**Core Concepts:** DSA · OOP · SQL · REST APIs · JWT Authentication · Spring Security · Spring Data JPA · AOP
 
 ---
 
 ## 💼 Experience
 
-- **Backend Development | Academic & Personal Projects**
-  - Designed and developed backend applications using Java and Spring Boot.
-  - Worked with REST APIs, authentication, database integration, and secure application architecture.
-  - Practiced building maintainable and scalable application components.
+### Backend Development & Project Experience
+
+- **Java Backend Developer | Personal & Academic Projects**
+  - Developed backend applications using Java and Spring Boot, implementing REST APIs, authentication and database integration.
+
+- **HCL Training | BankEase Banking Application**
+  - Worked on a full-stack banking application involving Spring Boot, Angular, MySQL, JWT authentication and role-based access control.
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-### 🌦️ Weather Tracker API
-**Java | Spring Boot | JWT | REST API**
+### 🛒 ShopSphere – Full-Stack E-Commerce Application
 
-- Developed a secure weather tracking REST API with JWT authentication and external weather service integration.
+**Java | Spring Boot | PostgreSQL | React**
+
+- Developed a full-stack e-commerce application with Spring Boot and PostgreSQL, focusing on backend services and application functionality.
+
+### 🏦 BankEase – Banking Management System
+
+**Java | Spring Boot | Angular | MySQL | JWT**
+
+- Developed a full-stack banking application with JWT authentication and role-based access control.
 
 ### 🎬 CineSphere – Movie Ticket Booking System
+
 **Java | Spring Boot | Spring Security | PostgreSQL**
 
-- Built a full-stack movie ticket booking application featuring movie discovery, seat selection, secure bookings, and payment processing.
+- Built a movie ticket booking system featuring movie discovery, seat selection, secure bookings and payment processing.
 
-### 💻 LeetCode Practice
-**Java | Data Structures & Algorithms**
+### 🌦️ Weather Tracker API
 
-- Practicing problem-solving through Java solutions, focusing on arrays, strings, hashing, sliding window, and other DSA concepts.
+**Java | Spring Boot | JWT | REST API**
+
+- Built a secure weather tracking API with JWT authentication and external weather service integration.
 
 ---
 
 ## 🎓 Education & Certifications
 
 ### 🎓 Bachelor of Technology (B.Tech)
+
 **Computer Science & Engineering**
 
 ABES Engineering College
 
 - CGPA: **8.73 / 10**
 
-### 🏆 Achievements
+### 📚 Academic Background
 
-- LeetCode 100 Days Badge
-- Consistent practice in Data Structures & Algorithms
+- **Class XII (ISC)** — St. Antony's Inter College, 2024 · 89.73%
+- **Class X (ICSE)** — St. Antony's Inter College, 2022 · 96.80%
+
+### 📜 Certifications
+
+- Java Spring Framework, Spring Boot, Spring AI – Gen AI — **Udemy (Telusko), June 2026**
+- 500 Difficulty Rating Practice — **CodeChef, September 2025**
+- Adobe University Hackathon — **Certificate of Participation, August 2026**
+
+### 🏅 Competitive Programming
+
+- 🥇 **LeetCode:** 250+ problems solved · Contest Rating 1437 · 100 Days Badge (2026)
+- 🥇 **CodeChef:** Rating 1182
+- 🥇 **GeeksforGeeks:** 40+ problems solved
 
 ---
 
-## 📊 GitHub Statistics
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Varun-2-ux&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<a href="https://github.com/Varun-2-ux">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=Varun-2-ux&show_icons=true&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="Varun's GitHub Stats"
+  />
+</a>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Varun-2-ux&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/Varun-2-ux">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Varun-2-ux&layout=compact&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="Varun's Top Languages"
+  />
+</a>
 
 </div>
 
 ---
-
-<div align="center">
-
-### 💡 Code. Learn. Build. Repeat.
-
-**Thanks for visiting my GitHub profile!** 🚀
-
-</div>
