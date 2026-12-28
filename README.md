@@ -83,11 +83,6 @@ ABES Engineering College
 
 - CGPA: **8.73 / 10**
 
-### 📚 Academic Background
-
-- **Class XII (ISC)** — St. Antony's Inter College, 2024 · 89.73%
-- **Class X (ICSE)** — St. Antony's Inter College, 2022 · 96.80%
-
 ### 📜 Certifications
 
 - Java Spring Framework, Spring Boot, Spring AI – Gen AI — **Udemy (Telusko), June 2026**
